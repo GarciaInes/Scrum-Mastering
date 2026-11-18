@@ -26,6 +26,7 @@ What to look for within your backlog, worth reocurrence review:
 * Do we have enough info to get started?
 * How would we monitor how it performs?
 * How could that monitoring be proactive? (rather than the usual reacitve)
+* What behaviour are we hoping to change?
 
 ### INVEST: 
 #### * _independent, negotiable, valuable, estimable, small, and testable work items?_
