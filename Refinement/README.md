@@ -1,7 +1,7 @@
-In the Scrum framework the **Refinenment** is one of the check points added the latests. Is a practice that happens 'just-in-time', works best as recent to the upcoming sprint as possible, sort of a couple days before the start of a new cycle/sprint. 
+In the Scrum framework the **Refinenment** is one of the 'check points' that was added the latest. Refinement is a practice to happen at 'just-in-time', works best when is as recent to the upcoming sprint as possible, sort of a couple days before the start of a new cycle/sprint. 
 (Refinement is technically an ongoing activity, not a formal Scrum event/checkpoint)
 
-There are multiple reasons why is only a couple of days prior new sprint starting (relative to sprint lenght of course!):
+There are multiple reasons why it happens only a couple of days prior new sprint starting (relative to sprint length of course!):
 * Reduce context switch and attention diversion from the team.
 * Reduce deviation from a far future.
 * The closest to the current state, the easiest to assess.
